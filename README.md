@@ -207,6 +207,7 @@ info = {
 ## 🧑‍🎓 Repositórios das turmas atuais
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=dev-alexmachado&repo=logica_de_programacao_tec.029.001&theme=github_dark_dimmed&description_lines_count=3)](https://github.com/dev-alexmachado/logica_de_programacao_tec.029.001)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=dev-alexmachado&repo=qua544005_sistema_django&theme=github_dark_dimmed)](https://github.com/dev-alexmachado/qua544005_sistema_django)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=dev-alexmachado&repo=qua544005_tradutor_ocr&description_lines_count=3&theme=github_dark_dimmed)](https://github.com/dev-alexmachado/qua544005_tradutor_ocr)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=dev-alexmachado&repo=qua544005_gitergeist&theme=github_dark_dimmed)](https://github.com/dev-alexmachado/qua544005_gitergeist)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=dev-alexmachado&repo=auto_flask_alex_machado_qua544005&theme=github_dark_dimmed)](https://github.com/dev-alexmachado/auto_flask_alex_machado_qua544005)
