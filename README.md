@@ -175,7 +175,7 @@ info = {
 <div align="center">
   <a href="https://github.com/stats-organization/github-stats-extended" target="_blank">
     <!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=dev-alexmachado&layout=donut&langs_count=6&theme=github_dark_dimmed&hide=jupyter%20notebook,TypeScript,Portugol&locale=pt-br&hide_title=false&langs_count=6&layout=pie&custom_title=Porcentagem&size_weight=0.5&count_weight=0.5" alt="languages graph" /> -->
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=dev-alexmachado&layout=pie&langs_count=8&theme=github_dark_dimmed&hide=jupyter%20notebook,Portugol,TeX,Batchfile&locale=pt-br&custom_title=Porcentagem&size_weight=0.5&count_weight=0.5&hide_border=false" alt="languages graph" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=dev-alexmachado&layout=pie&langs_count=8&theme=github_dark_dimmed&hide=jupyter%20notebook,Portugol,TeX,Batchfile&locale=pt-br&custom_title=Porcentagem&size_weight=0.5&hide_border=false&count_weight=0.5" alt="languages graph" />
     <img src="https://github-stats-extended.vercel.app/api/top-langs?username=dev-alexmachado&layout=normal&langs_count=8&theme=github_dark_dimmed&hide=jupyter%20notebook,Portugol,TeX,Batchfile&hide_border=false&locale=pt-br&custom_title=Tamanho&size_weight=0.5&count_weight=0.5&stats_format=bytes" alt="languages graph" />
     <!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=dev-alexmachado&layout=pie&langs_count=6&theme=one_dark_pro&hide=jupyter%20notebook,TypeScript,Portugol&locale=pt-br&langs_count=6&hide_border=false&layout=pie&custom_title=Porcentagem&size_weight=0.5&count_weight=0.5" alt="languages graph" /> -->
     <!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=dev-alexmachado&langs_count=6&theme=github_dark_dimmed&hide=jupyter%20notebook,TypeScript,Portugol&locale=pt-br&langs_count=7&layout=normal&stats_format=bytes&custom_title=Tamanho&size_weight=0.5&count_weight=0.5" alt="languages graph"/> -->
@@ -221,10 +221,10 @@ info = {
 
 ---
 
-## 🎮 Breakout
+## 🎮 Galaga
 
 <a href="https://abozanona.github.io/pacman-contribution-graph/">
-  <img src="img/arcade-breakout.svg" alt="Game">
+  <img src="img/acrade-galaga.svg" alt="Game">
 </a>
 <!-- <a href="https://github.com/platane/snk">
   <img src="img/arcade-snake.svg" alt="Snake">
