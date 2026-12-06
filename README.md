@@ -60,7 +60,9 @@ info = {
   <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Web_com_Angular_e_NoSQL_%7C_SENAI-164194?style=plastic&label=2018&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Braile_%7C_SENAI-164194?style=plastic&label=2016&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Web_%7C_SENAI-164194?style=plastic&label=2015&labelColor=16161d"><br>
-  <img alt="Static Badge" src="https://img.shields.io/badge/Manutenção_de_Micro_%7C_SENAI-164194?style=plastic&label=2014&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Manutenção_de_Micro_e_Redes_%7C_SENAI-164194?style=plastic&label=2014&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvedor_Android_%7C_LogusTI-F37021?style=plastic&label=2012&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvedor_PHP_Avançado_%7C_Eibineti-1F619B?style=plastic&label=2011&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Delphi_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2006&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Lógica_de_Programação_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2006&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Configuração_de_Micro_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2006&labelColor=16161d"><br>
