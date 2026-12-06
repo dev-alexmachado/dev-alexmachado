@@ -39,6 +39,8 @@ info = {
 
 ## 🎓 Formação
 
+### Educação
+
 <a href="https://shields.io/badges">
   <img alt="Static Badge" src="https://img.shields.io/badge/Bacharel_em_Sistemas_de_Informa%C3%A7%C3%A3o_%7C_Faculdade_Anhanguera_--_FACNET-F37021?style=plastic&label=2010&labelColor=16161d&link=https%3A%2F%2Fshields.io%2Fbadges">
   <br>
@@ -49,18 +51,39 @@ info = {
   <img alt="Static Badge" src="https://img.shields.io/badge/N%C3%ADvel_Fundamental_%7C_Col%C3%A9gio_Compacto_Gama-36324d?style=plastic&label=1999&labelColor=16161d">
 </a>
 
+
+### Qualificações
+
+<a href="https://shields.io/badges">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_IA_com_Python_%7C_SENAI-164194?style=plastic&label=2024&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Python_%7C_SENAI-164194?style=plastic&label=2024&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Web_com_Angular_e_NoSQL_%7C_SENAI-164194?style=plastic&label=2018&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Braile_%7C_SENAI-164194?style=plastic&label=2016&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Web_%7C_SENAI-164194?style=plastic&label=2015&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Manutenção_de_Micro_%7C_SENAI-164194?style=plastic&label=2014&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Delphi_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2006&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Lógica_de_Programação_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2006&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Configuração_de_Micro_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2006&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Montagem_de_Micro_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2005&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Web_Design_%7C_CEP--ETB_--_Escola_T%C3%A9cnica_de_Bras%C3%ADlia-070?style=plastic&label=2005&labelColor=16161d"><br>
+</a>
+
 ## 👨‍💼 Ocupação
 
 ### Atual
 
 <a href="https://shields.io/badges">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Instrutor_de_TI_N%C3%ADvel_I_%7C_SENAI-164194?style=plastic&label=Desde%202014&labelColor=E84910">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Instrutor_de_TI_N%C3%ADvel_Superior_I_%7C_SENAI-164194?style=plastic&label=Desde%202014&labelColor=E84910">
 </a>
 
 ### Anteriores
 
 <a href="https://shields.io/badges">
   <img alt="Static Badge" src="https://img.shields.io/badge/Instrutor%2FConsultor_TI_%7C_Partner_RH_Consultoria-333?style=plastic&label=2012%20%7C%202014&labelColor=16161d">
+  <br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Instrutor%20TI%20%7C%20October_Cursos_e_Treinamentos-333?style=plastic&label=2011%20%7C%202012&labelColor=16161D">
+  <br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/Instrutor%20TI%20%7C%20Microcamp-333?style=plastic&label=2011&labelColor=16161D">
   <br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Instrutor%20TI%20%7C%20BMC-333?style=plastic&label=2010%20%7C%202011&labelColor=16161D">
   <br>
