@@ -55,7 +55,7 @@ info = {
 ### Qualificações
 
 <a href="https://shields.io/badges">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_IA_com_Python_%7C_SENAI-164194?style=plastic&label=2024&labelColor=16161d"><br>
+  <img alt="Static Badge" src="https://img.shields.io/badge/IA_e_Ciência_de_Dados_com_Python_%7C_SENAI-164194?style=plastic&label=2024&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Python_%7C_SENAI-164194?style=plastic&label=2024&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Desenvolvimento_Web_com_Angular_e_NoSQL_%7C_SENAI-164194?style=plastic&label=2018&labelColor=16161d"><br>
   <img alt="Static Badge" src="https://img.shields.io/badge/Braile_%7C_SENAI-164194?style=plastic&label=2016&labelColor=16161d"><br>
