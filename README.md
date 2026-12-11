@@ -2,7 +2,7 @@
 <p>
   <a href="https://www.readmecodegen.com/">
     <!-- <img src="img/banner.png" alt="banner" style="min-width: 100%" /> -->
-    <img src="img/banner-github-v2027.png" alt="banner" style="min-width: 100%" />
+    <img src="img/banner-github-v2027.1.png" alt="banner" style="min-width: 100%" />
   </a>
 </p>
 
